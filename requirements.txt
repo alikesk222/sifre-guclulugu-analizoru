@@ -1,0 +1,6 @@
+# Şifre Güçlülüğü Analizörü - Gereksinimler
+# Bu proje sadece Python standart kütüphanelerini kullanır
+# Tkinter Python ile birlikte gelir
+
+# Test için (opsiyonel)
+pytest>=7.0.0
